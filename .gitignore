@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+
+# Downloaded and generated data (rebuild with scripts/)
+data/raw/
+data/cache/
+out/
+
+# Secrets and solver licenses: never commit
+*.lic
+.env
+.env.*
+
+# Organizer material we may not redistribute
+doc/*.pdf
+*:Zone.Identifier
+
+# Literature notes and reports (third-party excerpts; keep out of the MIT repo)
+research_notes/
+reports/
+
+# Local Cloudflare development
+.wrangler/
+.dev.vars*
+node_modules/

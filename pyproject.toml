@@ -1,0 +1,32 @@
+[project]
+name = "noriai"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "contextily>=1.7.1",
+    "folium>=1.0.0",
+    "geopandas>=1.2.0",
+    "highspy>=1.16.0",
+    "matplotlib>=3.11.2",
+    "openai>=3.57.0",
+    "osmnx>=2.2.0",
+    "requests>=2.34.2",
+    "scikit-learn>=1.9.1",
+    "scipy>=1.18.1",
+    "streamlit>=1.67.0",
+]
+
+[project.optional-dependencies]
+gurobi = [
+    "gurobipy>=14.0.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "vl-convert-python>=1.9.0.post1",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

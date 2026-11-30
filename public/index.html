@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>安平町の乗り合い | Noriai</title>
+<link rel="stylesheet" href="./style.css">
+<header><nav><b>Noriai</b><a href="#read">言葉を読み取る</a><a href="#plan">配車を見る</a><a href="https://github.com/ggnsjp/noriai-local">GitHub</a></nav></header>
+<main>
+<h1>安平町の乗り合い</h1>
+<p class="intro">木曜の朝、通院と役場の用事が重なりました。5人のお出かけを、町を走る通勤の車と循環バスでどう手配するか見てみましょう。</p>
+<section id="read">
+<h2>住民のことば</h2>
+<div class="split"><article><label for="example">書き起こしを選ぶ</label><select id="example"></select><blockquote id="speech"></blockquote>
+<p class="note">架空の会話です。高知・津軽の例では、安平町の同じ用事を別の言い方で頼みます。</p>
+<button id="extract" type="button">LLM で読み取る</button></article>
+<article class="card"><h3 id="field-title">例文の読み取り見本</h3><dl id="fields"></dl><p id="status" role="status"></p>
+<button id="accept" type="button" hidden>この内容を確認して配車例を見る</button></article></div>
+</section>
+<section id="plan"><h2>木曜の配車</h2><label for="scenario">計画を切り替える</label>
+<select id="scenario"><option value="optimized">5人をまとめて手配</option><option value="first-come">5人を先着順に手配</option><option value="cancelled">中村さんが運転を取りやめた場合</option><option value="sato">佐藤さん1人だけの場合</option></select>
+<p class="note">安平町の道路網と時刻表で計算した結果です。時刻はシミュレーション上の値です。</p>
+<ul id="metrics" aria-live="polite"></ul>
+<iframe id="map" title="安平町の送迎経路と乗降地" loading="lazy"></iframe>
+<div class="scroll"><table><caption>乗る人ごとの予定</caption><thead><tr><th>利用者</th><th>行き先</th><th>手段</th><th>迎え・乗車</th><th>到着</th><th>予約</th></tr></thead><tbody id="rows"></tbody></table></div>
+</section></main>
+<footer>施設・道路 © OpenStreetMap contributors ／ 背景 地理院タイル ／ バス 安平町。住民と運転手は架空です。</footer>
+<script type="module" src="./app.js"></script>
+</html>
